@@ -1,0 +1,1 @@
+<view class="common-title data-v-f750fa3f"><view class="name data-v-f750fa3f"><slot name="name"></slot></view><view class="custom data-v-f750fa3f"><slot name="custom"></slot></view></view>
